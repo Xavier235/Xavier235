@@ -6,8 +6,8 @@ Python developer based in Lagos, Nigeria, focused on practical AI applications a
 
 - Nigerian academic platform that predicts admission chances, forecasts CGPA, and gives study recommendations
 - Repo: https://github.com/Xavier235/auguredu
-- Live: https://auguredu.lovable.app
-- Stack: Python, TypeScript, PostgreSQL, Supabase, Vite, Tailwind CSS
+- Live: https://auguredu-lrb4.vercel.app
+- Stack: Python, TypeScript, PostgreSQL, Supabase, Vite, Tailwind CSS, Vercel, Google Gemini
 
 ## What I do
 
